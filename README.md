@@ -15,3 +15,24 @@ terminal, and your choice of coding agent into one workspace.
 I also built **[auto-basic-auth](https://github.com/bwfront/auto-basic-auth)**,
 a browser extension that handles HTTP Basic and Digest Auth without
 interrupting you with login popups.
+
+### Open source contributions
+
+Upstreamed while building CresoEdit:
+
+- **[gpui-kit](https://github.com/longbridge/gpui-kit)**, the Rust UI kit
+  CresoEdit is built on: indent guides through blank and wrapped lines
+  ([#4485](https://github.com/longbridge/gpui-kit/pull/4485)), tooltips without
+  a window re-render on press ([#4475](https://github.com/longbridge/gpui-kit/pull/4475)),
+  `TextViewState::is_parsing` ([#4474](https://github.com/longbridge/gpui-kit/pull/4474)),
+  and an `indent_tab_size` getter ([#4473](https://github.com/longbridge/gpui-kit/pull/4473))
+
+Browser features for **[Ardia](https://github.com/ardia-browser/ardia)**, a free
+Chromium browser with a sidebar:
+
+- ⌥↩ in the command bar opens a URL in Split View
+  ([#1142](https://github.com/ardia-browser/ardia/pull/1142))
+- ⌘W closes all Shift-selected sidebar tabs
+  ([#1165](https://github.com/ardia-browser/ardia/pull/1165))
+- Borderless page frame, and no frame in full screen when tabs are hidden
+  ([#1181](https://github.com/ardia-browser/ardia/pull/1181))
