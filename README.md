@@ -22,7 +22,11 @@ Upstreamed while building CresoEdit:
 
 - **[gpui-kit](https://github.com/longbridge/gpui-kit)**, the Rust UI kit
   CresoEdit is built on: indent guides through blank and wrapped lines
-  ([#4485](https://github.com/longbridge/gpui-kit/pull/4485)), tooltips without
+  ([#4485](https://github.com/longbridge/gpui-kit/pull/4485)), a highlighted
+  indent guide for the block at the cursor
+  ([#4488](https://github.com/longbridge/gpui-kit/pull/4488)), Cmd-hover and
+  Cmd-click in inactive windows on macOS
+  ([#4489](https://github.com/longbridge/gpui-kit/pull/4489)), tooltips without
   a window re-render on press ([#4475](https://github.com/longbridge/gpui-kit/pull/4475)),
   `TextViewState::is_parsing` ([#4474](https://github.com/longbridge/gpui-kit/pull/4474)),
   and an `indent_tab_size` getter ([#4473](https://github.com/longbridge/gpui-kit/pull/4473))
