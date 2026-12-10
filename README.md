@@ -22,7 +22,11 @@ Upstreamed while building CresoEdit:
 
 - **[gpui-kit](https://github.com/longbridge/gpui-kit)**, the Rust UI kit
   CresoEdit is built on: very long lines shaped only where they are visible
-  ([#4348](https://github.com/longbridge/gpui-kit/pull/4348)), indent guides
+  ([#4348](https://github.com/longbridge/gpui-kit/pull/4348)), fast soft-wrap
+  resizing for JetBrains Mono
+  ([#4572](https://github.com/longbridge/gpui-kit/pull/4572)) and for lines with
+  arrows, key symbols and box drawing
+  ([#4573](https://github.com/longbridge/gpui-kit/pull/4573)), indent guides
   through blank and wrapped lines
   ([#4485](https://github.com/longbridge/gpui-kit/pull/4485)), a highlighted
   indent guide for the block at the cursor
