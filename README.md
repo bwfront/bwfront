@@ -32,6 +32,9 @@ Upstreamed while building CresoEdit:
   a window re-render on press ([#4475](https://github.com/longbridge/gpui-kit/pull/4475)),
   `TextViewState::is_parsing` ([#4474](https://github.com/longbridge/gpui-kit/pull/4474)),
   and an `indent_tab_size` getter ([#4473](https://github.com/longbridge/gpui-kit/pull/4473))
+- **[gpui-fast](https://github.com/longbridge/gpui-fast)**, GPUI with retained
+  rendering: mouse press and release no longer redraw every view in the window
+  ([#246](https://github.com/longbridge/gpui-fast/pull/246))
 
 Browser features for **[Ardia](https://github.com/ardia-browser/ardia)**, a free
 Chromium browser with a sidebar:
