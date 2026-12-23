@@ -39,7 +39,9 @@ Upstreamed while building CresoEdit:
   and an `indent_tab_size` getter ([#4473](https://github.com/longbridge/gpui-kit/pull/4473))
 - **[gpui-fast](https://github.com/longbridge/gpui-fast)**, GPUI with retained
   rendering: mouse press and release no longer redraw every view in the window
-  ([#246](https://github.com/longbridge/gpui-fast/pull/246))
+  ([#246](https://github.com/longbridge/gpui-fast/pull/246)), and menus fall back
+  into the window instead of crashing when the driver rejects a popup surface
+  on Linux ([#292](https://github.com/longbridge/gpui-fast/pull/292))
 
 Browser features for **[Ardia](https://github.com/ardia-browser/ardia)**, a free
 Chromium browser with a sidebar:
