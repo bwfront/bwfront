@@ -5,11 +5,14 @@ I build tools that make everyday development a little smoother.
 ### What I’m building
 
 **[CresoEdit](https://github.com/cresohq/cresoedit)** is an open-source
-code editor for macOS and Linux that I’m building in Rust. It brings editing, Git, a
-terminal, and your choice of coding agent into one workspace.
+code editor for macOS, Linux, and Windows that I’m building in Rust. It brings
+editing, Git, a terminal, and your choice of coding agent into one workspace.
 
-[Download for macOS and Linux](https://github.com/cresohq/cresoedit/releases/latest)
-(Apple Silicon, and AppImage, `.deb` or `.tar.gz` for x86_64 and ARM64)
+[Download the latest release](https://github.com/cresohq/cresoedit/releases/latest):
+
+- **macOS:** Apple Silicon
+- **Linux:** AppImage, `.deb` or `.tar.gz` for x86_64 and ARM64
+- **Windows (preview):** installer or portable ZIP for x64
 
 ![CresoEdit with a Rust file open and Codex docked beside the editor](https://raw.githubusercontent.com/cresohq/cresoedit/main/docs/media/workspace.webp)
 
