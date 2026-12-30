@@ -24,8 +24,8 @@ interrupting you with login popups.
 
 Upstreamed while building CresoEdit:
 
-- **[gpui-kit](https://github.com/longbridge/gpui-kit)**, the Rust UI kit
-  CresoEdit is built on: very long lines shaped only where they are visible
+- **[gpui-kit](https://github.com/longbridge/gpui-kit)**, a Rust UI kit that
+  CresoEdit's own kit grew out of: very long lines shaped only where they are visible
   ([#4348](https://github.com/longbridge/gpui-kit/pull/4348)), fast soft-wrap
   resizing for JetBrains Mono
   ([#4572](https://github.com/longbridge/gpui-kit/pull/4572)) and for lines with
